@@ -1,0 +1,188 @@
+.open-page{
+
+  padding:120px 20px 80px;
+}
+
+.open-page h1{
+
+  text-align:center;
+
+  font-size:3rem;
+
+  margin-bottom:50px;
+
+  font-family:'Playfair Display', serif;
+}
+
+.open-page span{
+  color:#ffbfd8;
+}
+
+.letters-container{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:25px;
+}
+
+/* ===================== */
+/* CARD */
+/* ===================== */
+
+.letter-card{
+
+  min-height:180px;
+
+  padding:30px 25px;
+
+  border-radius:30px;
+
+  background:rgba(255,255,255,0.07);
+
+  backdrop-filter:blur(14px);
+
+  cursor:pointer;
+
+  transition:0.4s ease;
+
+  overflow:hidden;
+}
+
+.letter-card:hover{
+
+  transform:translateY(-3px);
+}
+
+/* ===================== */
+/* CLOSED */
+/* ===================== */
+
+.closed-letter{
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  justify-content:center;
+
+  text-align:center;
+
+  min-height:120px;
+}
+
+.letter-heart{
+
+  font-size:3.5rem;
+
+  animation:heartbeat 1.5s infinite;
+}
+
+.closed-letter h3{
+
+  margin-top:15px;
+
+  color:#f8dbe7;
+
+  letter-spacing:2px;
+}
+
+/* ===================== */
+/* OPENED */
+/* ===================== */
+
+.opened{
+
+  animation:cardReveal 0.8s ease;
+}
+
+.heart-burst{
+
+  font-size:3rem;
+
+  text-align:center;
+
+  margin-bottom:20px;
+
+  animation:heartPop 0.8s ease;
+}
+
+.letter-card h2{
+
+  font-size:1.2rem;
+
+  margin-bottom:20px;
+
+  color:#ffd6e7;
+}
+
+.letter-card p{
+
+  line-height:2;
+
+  color:#f5e7ec;
+}
+
+/* ===================== */
+/* ANIMATIONS */
+/* ===================== */
+
+@keyframes heartbeat{
+
+  0%{
+    transform:scale(1);
+  }
+
+  25%{
+    transform:scale(1.15);
+  }
+
+  50%{
+    transform:scale(1);
+  }
+
+  75%{
+    transform:scale(1.2);
+  }
+
+  100%{
+    transform:scale(1);
+  }
+}
+
+@keyframes heartPop{
+
+  0%{
+    opacity:0;
+    transform:scale(0.2);
+  }
+
+  70%{
+    transform:scale(1.3);
+  }
+
+  100%{
+    opacity:1;
+    transform:scale(1);
+  }
+}
+
+@keyframes cardReveal{
+
+  from{
+
+    opacity:0;
+
+    transform:translateY(20px);
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:translateY(0);
+  }
+}

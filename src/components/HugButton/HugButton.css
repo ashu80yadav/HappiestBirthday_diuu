@@ -1,0 +1,277 @@
+.hug-container{
+
+  margin-top:60px;
+
+  display:flex;
+
+  justify-content:center;
+}
+
+.hug-button{
+
+  padding:18px 35px;
+
+  border:none;
+
+  border-radius:50px;
+
+  background:#ffd6e7;
+
+  color:#111;
+
+  font-size:1rem;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.hug-button:hover{
+
+  transform:translateY(-3px);
+}
+
+/* ===================== */
+/* Overlay */
+/* ===================== */
+
+.hug-overlay{
+
+  position:fixed;
+
+  inset:0;
+
+  z-index:9999;
+
+  background:rgba(5,5,10,0.95);
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+  padding:20px;
+
+  animation:fadeIn 0.6s ease;
+}
+
+/* ===================== */
+/* Hug Scene */
+/* ===================== */
+
+.hug-scene{
+
+  position:relative;
+
+  width:280px;
+
+  height:180px;
+
+  margin-bottom:40px;
+}
+
+/* Left Arm */
+
+.arm-left{
+
+  position:absolute;
+
+  left:-120px;
+
+  top:50%;
+
+  transform:translateY(-50%);
+
+  width:140px;
+
+  height:40px;
+
+  border-radius:40px;
+
+  background:linear-gradient(
+    to right,
+    #ffbfd8,
+    #ffd6e7
+  );
+
+  animation:leftArm 1.6s forwards;
+}
+
+/* Right Arm */
+
+.arm-right{
+
+  position:absolute;
+
+  right:-120px;
+
+  top:50%;
+
+  transform:translateY(-50%);
+
+  width:140px;
+
+  height:40px;
+
+  border-radius:40px;
+
+  background:linear-gradient(
+    to left,
+    #ffbfd8,
+    #ffd6e7
+  );
+
+  animation:rightArm 1.6s forwards;
+}
+
+/* Heart */
+
+.heart-center{
+
+  position:absolute;
+
+  left:50%;
+
+  top:50%;
+
+  transform:translate(-50%, -50%);
+
+  font-size:4rem;
+
+  animation:heartbeat 1.3s infinite;
+}
+
+/* ===================== */
+/* Text */
+/* ===================== */
+
+.hug-message{
+
+  text-align:center;
+
+  max-width:350px;
+}
+
+.hug-message h2{
+
+  margin-bottom:20px;
+
+  font-size:2rem;
+}
+
+.hug-message p{
+
+  line-height:2;
+
+  color:#f4dfe8;
+}
+
+/* ===================== */
+/* Continue */
+/* ===================== */
+
+.continue-btn{
+
+  margin-top:35px;
+
+  padding:15px 28px;
+
+  border:none;
+
+  border-radius:30px;
+
+  background:#ffd6e7;
+
+  color:#111;
+
+  font-weight:600;
+
+  cursor:pointer;
+}
+
+/* ===================== */
+/* Animations */
+/* ===================== */
+
+@keyframes leftArm{
+
+  from{
+    left:-120px;
+  }
+
+  to{
+    left:15px;
+  }
+}
+
+@keyframes rightArm{
+
+  from{
+    right:-120px;
+  }
+
+  to{
+    right:15px;
+  }
+}
+
+@keyframes heartbeat{
+
+  0%{
+    transform:translate(-50%, -50%) scale(1);
+  }
+
+  25%{
+    transform:translate(-50%, -50%) scale(1.15);
+  }
+
+  50%{
+    transform:translate(-50%, -50%) scale(1);
+  }
+
+  75%{
+    transform:translate(-50%, -50%) scale(1.2);
+  }
+
+  100%{
+    transform:translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+  }
+
+  to{
+    opacity:1;
+  }
+}
+
+/* ===================== */
+/* Mobile */
+/* ===================== */
+
+@media (max-width:480px){
+
+  .hug-scene{
+
+    width:220px;
+  }
+
+  .heart-center{
+
+    font-size:3rem;
+  }
+
+  .hug-message h2{
+
+    font-size:1.6rem;
+  }
+}

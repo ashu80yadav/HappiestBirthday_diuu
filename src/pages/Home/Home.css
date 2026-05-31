@@ -1,0 +1,183 @@
+.home-page{
+
+    width:100%;
+    min-height:100vh;
+  
+    position:relative;
+  
+    overflow:hidden;
+  }
+  
+  /* HERO SECTION */
+  
+  .hero-section{
+  
+    min-height:100vh;
+  
+    display:flex;
+    flex-direction:column;
+  
+    justify-content:center;
+    align-items:center;
+  
+    text-align:center;
+  
+    padding:20px;
+  
+    position:relative;
+    z-index:2;
+  }
+  
+  .small-title{
+  
+    letter-spacing:4px;
+  
+    font-size:0.7rem;
+  
+    color:#d8b5c4;
+  
+    margin-bottom:25px;
+  }
+  
+  .main-title{
+  
+    font-size:4rem;
+  
+    line-height:1.1;
+  
+    font-family:'Playfair Display', serif;
+  
+    font-weight:700;
+  
+    color:white;
+  
+    margin-bottom:30px;
+  }
+  
+  .main-title span{
+    color:#ffbfd8;
+  }
+  
+  .enter-button{
+  
+    margin-top:40px;
+  
+    padding:16px 30px;
+  
+    border-radius:50px;
+  
+    background:rgba(255,255,255,0.12);
+  
+    backdrop-filter:blur(10px);
+  
+    border:1px solid rgba(255,255,255,0.1);
+  
+    color:white;
+  
+    transition:0.4s;
+  }
+  
+  .enter-button:hover{
+    transform:scale(1.05);
+  }
+  
+  .scroll-indicator{
+  
+    position:absolute;
+    bottom:40px;
+  
+    font-size:0.8rem;
+  
+    letter-spacing:3px;
+  
+    color:#c9a9b8;
+  
+    animation:float 2s infinite;
+  }
+  
+  /* MESSAGE SECTION */
+  
+  .home-message{
+  
+    padding:80px 25px;
+  
+    text-align:center;
+  
+    position:relative;
+    z-index:2;
+  }
+  
+  .home-message h2{
+  
+    font-size:2rem;
+  
+    line-height:1.5;
+  
+    margin-bottom:30px;
+  
+    font-family:'Playfair Display', serif;
+  }
+  
+  .home-message p{
+  
+    font-size:1rem;
+  
+    line-height:2;
+  
+    color:#e4d6dc;
+  }
+  
+  /* GLOWING ORBS */
+  
+  .gradient-orb{
+  
+    position:absolute;
+  
+    border-radius:50%;
+  
+    filter:blur(90px);
+  
+    opacity:0.35;
+  
+    z-index:1;
+  }
+  
+  .orb1{
+  
+    width:250px;
+    height:250px;
+  
+    background:#ff4fa3;
+  
+    top:-50px;
+    left:-80px;
+  }
+  
+  .orb2{
+  
+    width:300px;
+    height:300px;
+  
+    background:#7f5cff;
+  
+    bottom:0;
+    right:-120px;
+  }
+  
+  /* FLOAT ANIMATION */
+  
+  @keyframes float{
+  
+    0%{
+      transform:translateY(0);
+    }
+  
+    50%{
+      transform:translateY(-8px);
+    }
+  
+    100%{
+      transform:translateY(0);
+    }
+  
+  }

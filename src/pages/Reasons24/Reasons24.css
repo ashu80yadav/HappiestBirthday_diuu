@@ -1,0 +1,70 @@
+.reasons-page{
+
+    width:100%;
+  
+    min-height:100vh;
+  
+    padding:120px 20px 80px;
+  
+    position:relative;
+  }
+  
+  .reasons-header{
+  
+    text-align:center;
+  
+    margin-bottom:60px;
+  }
+  
+  .reasons-header p{
+  
+    letter-spacing:4px;
+  
+    font-size:0.75rem;
+  
+    color:#d2b5c0;
+  
+    margin-bottom:20px;
+  }
+  
+  .reasons-header h1{
+  
+    font-size:2.8rem;
+  
+    line-height:1.3;
+  
+    font-family:'Playfair Display', serif;
+  }
+  
+  .reasons-header span{
+    color:#ffbfd8;
+  }
+  
+  .reasons-container{
+  
+    display:flex;
+  
+    flex-direction:column;
+  
+    gap:25px;
+  }
+  
+  /* ANIMATION */
+  
+  .fade-card{
+  
+    opacity:0;
+  
+    transform:translateY(40px);
+  
+    animation:fadeUp 0.8s forwards ease;
+  }
+  
+  @keyframes fadeUp{
+  
+    to{
+      opacity:1;
+      transform:translateY(0);
+    }
+  
+  }

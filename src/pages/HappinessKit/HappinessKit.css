@@ -1,0 +1,191 @@
+.kit-page{
+
+    padding:120px 20px 80px;
+  
+    text-align:center;
+  }
+  
+  .kit-subtitle{
+  
+    letter-spacing:4px;
+  
+    color:#c7aeb9;
+  
+    font-size:0.75rem;
+  
+    margin-bottom:15px;
+  }
+  
+  .kit-page h1{
+  
+    font-size:3rem;
+  
+    margin-bottom:20px;
+  
+    font-family:'Playfair Display', serif;
+  }
+  
+  .kit-page span{
+  
+    color:#ffbfd8;
+  }
+  
+  .kit-description{
+  
+    max-width:500px;
+  
+    margin:0 auto 50px;
+  
+    line-height:2;
+  
+    color:#f3e4ea;
+  }
+  
+  .kit-grid{
+  
+    display:grid;
+  
+    grid-template-columns:repeat(2,1fr);
+  
+    gap:18px;
+  }
+  
+  .kit-card{
+  
+    padding:30px 15px;
+  
+    border-radius:25px;
+  
+    background:rgba(255,255,255,0.08);
+  
+    backdrop-filter:blur(18px);
+  
+    border:1px solid rgba(255,255,255,0.08);
+  
+    cursor:pointer;
+  
+    transition:.3s;
+  }
+  
+  .kit-card:hover{
+  
+    transform:translateY(-4px);
+  }
+  
+  .kit-emoji{
+  
+    font-size:2.5rem;
+  
+    margin-bottom:15px;
+  }
+  
+  .kit-card h3{
+  
+    font-size:1rem;
+  
+    line-height:1.5;
+  }
+  
+  /* POPUP */
+  
+  .kit-popup{
+  
+    position:fixed;
+  
+    inset:0;
+  
+    background:rgba(0,0,0,0.85);
+  
+    display:flex;
+  
+    justify-content:center;
+  
+    align-items:center;
+  
+    z-index:9999;
+  
+    padding:20px;
+  }
+  
+  .kit-popup-card{
+  
+    width:100%;
+  
+    max-width:400px;
+  
+    padding:35px 25px;
+  
+    border-radius:30px;
+  
+    background:#14141f;
+  
+    text-align:center;
+  
+    animation:popupIn .4s ease;
+  }
+  
+  .popup-emoji{
+  
+    font-size:4rem;
+  
+    margin-bottom:15px;
+  }
+  
+  .kit-popup-card h2{
+  
+    margin-bottom:15px;
+  }
+  
+  .kit-popup-card p{
+  
+    line-height:2;
+  
+    color:#f3e4ea;
+  }
+  
+  .kit-popup-card button{
+  
+    margin-top:25px;
+  
+    padding:12px 25px;
+  
+    border:none;
+  
+    border-radius:25px;
+  
+    background:#ffd6e7;
+  
+    cursor:pointer;
+  
+    font-weight:600;
+  }
+  
+  @keyframes popupIn{
+  
+    from{
+  
+      opacity:0;
+  
+      transform:scale(.8);
+    }
+  
+    to{
+  
+      opacity:1;
+  
+      transform:scale(1);
+    }
+  }
+  
+  @media(max-width:480px){
+  
+    .kit-grid{
+  
+      grid-template-columns:1fr;
+    }
+  
+    .kit-page h1{
+  
+      font-size:2.4rem;
+    }
+  }

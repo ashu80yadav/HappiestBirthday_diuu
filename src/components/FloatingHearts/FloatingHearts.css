@@ -1,0 +1,68 @@
+.hearts-container{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    top:0;
+    left:0;
+    overflow:hidden;
+    z-index:-1;
+  }
+  
+  .hearts-container span{
+  
+    position:absolute;
+    bottom:-50px;
+  
+    font-size:2rem;
+    color:rgba(255,182,217,0.2);
+  
+    animation:floatUp 10s linear infinite;
+  }
+  
+  .hearts-container span:nth-child(1){
+    left:10%;
+    animation-duration:8s;
+  }
+  
+  .hearts-container span:nth-child(2){
+    left:25%;
+    animation-duration:11s;
+  }
+  
+  .hearts-container span:nth-child(3){
+    left:40%;
+    animation-duration:7s;
+  }
+  
+  .hearts-container span:nth-child(4){
+    left:60%;
+    animation-duration:12s;
+  }
+  
+  .hearts-container span:nth-child(5){
+    left:75%;
+    animation-duration:9s;
+  }
+  
+  .hearts-container span:nth-child(6){
+    left:90%;
+    animation-duration:13s;
+  }
+  
+  @keyframes floatUp{
+  
+    0%{
+      transform:translateY(0);
+      opacity:0;
+    }
+  
+    20%{
+      opacity:1;
+    }
+  
+    100%{
+      transform:translateY(-120vh);
+      opacity:0;
+    }
+  
+  }

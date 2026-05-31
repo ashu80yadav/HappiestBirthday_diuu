@@ -1,0 +1,217 @@
+.broken-page{
+
+    padding:120px 20px 80px;
+  
+    text-align:center;
+  }
+  
+  .broken-subtitle{
+  
+    letter-spacing:4px;
+  
+    font-size:.75rem;
+  
+    color:#c7aeb9;
+  
+    margin-bottom:15px;
+  }
+  
+  .broken-page h1{
+  
+    font-size:3rem;
+  
+    margin-bottom:40px;
+  
+    font-family:'Playfair Display', serif;
+  }
+  
+  .broken-page span{
+  
+    color:#ffbfd8;
+  }
+  
+  /* LETTER */
+  
+  .letter-box{
+  
+    background:rgba(255,255,255,0.07);
+  
+    backdrop-filter:blur(16px);
+  
+    border-radius:30px;
+  
+    padding:35px 25px;
+  
+    text-align:left;
+  
+    max-width:700px;
+  
+    margin:auto;
+  
+    line-height:2.2;
+  }
+  
+  .letter-box p{
+  
+    color:#f5e8ee;
+  }
+  
+  /* BUTTON */
+  
+  .hold-hand-btn{
+  
+    margin-top:40px;
+  
+    padding:18px 32px;
+  
+    border:none;
+  
+    border-radius:50px;
+  
+    cursor:pointer;
+  
+    background:#ffd6e7;
+  
+    color:#111;
+  
+    font-weight:600;
+  }
+  
+  /* POPUP */
+  
+  .comfort-popup{
+  
+    position:fixed;
+  
+    inset:0;
+  
+    background:rgba(0,0,0,.88);
+  
+    display:flex;
+  
+    justify-content:center;
+  
+    align-items:center;
+  
+    z-index:9999;
+  
+    padding:20px;
+  }
+  
+  .comfort-card{
+  
+    width:100%;
+  
+    max-width:420px;
+  
+    background:#13131b;
+  
+    padding:35px 25px;
+  
+    border-radius:30px;
+  
+    text-align:center;
+  
+    animation:popupIn .4s ease;
+  }
+  
+  .holding-hand{
+  
+    font-size:4rem;
+  
+    margin-bottom:20px;
+  
+    animation:floatHand 2s infinite;
+  }
+  
+  .comfort-card h2{
+  
+    margin-bottom:20px;
+  }
+  
+  .comfort-card p{
+  
+    line-height:2;
+  
+    color:#f3e4ea;
+  }
+  
+  .comfort-card button{
+  
+    margin-top:25px;
+  
+    padding:12px 25px;
+  
+    border:none;
+  
+    border-radius:25px;
+  
+    background:#ffd6e7;
+  
+    cursor:pointer;
+  }
+  
+  /* COMFORT MESSAGES */
+  
+  .comfort-grid{
+  
+    margin-top:60px;
+  
+    display:grid;
+  
+    gap:18px;
+  }
+  
+  .comfort-item{
+  
+    background:rgba(255,255,255,.06);
+  
+    padding:18px;
+  
+    border-radius:20px;
+  
+    color:#f4dce7;
+  }
+  
+  /* ANIMATIONS */
+  
+  @keyframes popupIn{
+  
+    from{
+      opacity:0;
+      transform:scale(.8);
+    }
+  
+    to{
+      opacity:1;
+      transform:scale(1);
+    }
+  }
+  
+  @keyframes floatHand{
+  
+    0%{
+      transform:translateY(0);
+    }
+  
+    50%{
+      transform:translateY(-10px);
+    }
+  
+    100%{
+      transform:translateY(0);
+    }
+  }
+  
+  @media(max-width:480px){
+  
+    .broken-page h1{
+  
+      font-size:2.3rem;
+    }
+  
+    .letter-box{
+  
+      line-height:2;
+    }
+  }

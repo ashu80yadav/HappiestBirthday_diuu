@@ -1,0 +1,58 @@
+.hidden-message-wrapper{
+
+    margin-top:40px;
+  
+    display:flex;
+  
+    justify-content:center;
+  }
+  
+  .secret-star{
+  
+    border:none;
+  
+    background:none;
+  
+    color:#ffd6e7;
+  
+    font-size:2rem;
+  
+    cursor:pointer;
+  
+    animation:pulse 2s infinite;
+  }
+  
+  .secret-message-card{
+  
+    width:90%;
+  
+    padding:25px;
+  
+    border-radius:25px;
+  
+    background:rgba(255,255,255,0.08);
+  
+    backdrop-filter:blur(12px);
+  
+    text-align:center;
+  
+    line-height:2;
+  
+    color:#ffeaf2;
+  }
+  
+  @keyframes pulse{
+  
+    0%{
+      transform:scale(1);
+    }
+  
+    50%{
+      transform:scale(1.2);
+    }
+  
+    100%{
+      transform:scale(1);
+    }
+  
+  }

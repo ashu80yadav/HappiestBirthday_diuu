@@ -1,0 +1,70 @@
+.memory-page {
+  padding: 120px 20px 80px;
+}
+
+.memory-page h1 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 50px;
+  font-family: 'Playfair Display', serif;
+}
+
+.memory-page span {
+  color: #ffbfd8;
+}
+
+.memory-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Updated Memory Card for the Reveal Effect */
+.memory-card {
+  overflow: hidden;
+  border-radius: 30px;
+  background: #111;
+  position: relative; /* Needed to position the overlay */
+  cursor: pointer;    /* Shows the user it's clickable */
+}
+
+/* Image styling - Default size remains exactly the same */
+.memory-card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  transition: filter 0.6s ease; /* Smooth transition for the reveal */
+  
+  /* Initial hidden state: blurred and darkened */
+  filter: blur(15px) brightness(0.4); 
+}
+
+/* When the card gets the 'revealed' class, remove the blur */
+.memory-card.revealed img {
+  filter: blur(0) brightness(1);
+}
+
+/* The text overlay prompting the user to click */
+.reveal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  pointer-events: none; /* Prevents the overlay from blocking the click event */
+  transition: opacity 0.6s ease;
+  z-index: 2;
+}
+
+/* Hide the overlay text once revealed */
+.memory-card.revealed .reveal-overlay {
+  opacity: 0;
+}

@@ -1,0 +1,28 @@
+.music-player{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    z-index:1000;
+  }
+  
+  .music-player button{
+  
+    padding:14px 22px;
+  
+    border:none;
+    border-radius:50px;
+  
+    background:rgba(255,255,255,0.1);
+  
+    backdrop-filter:blur(10px);
+  
+    color:white;
+  
+    cursor:pointer;
+  
+    transition:0.3s;
+  }
+  
+  .music-player button:hover{
+    background:rgba(255,255,255,0.2);
+  }

@@ -1,0 +1,269 @@
+.reason-card{
+
+  width:100%;
+
+  min-height:220px;
+
+  padding:30px;
+
+  border-radius:30px;
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(18px);
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  position:relative;
+
+  overflow:hidden;
+
+  transition:0.5s ease;
+
+  cursor:pointer;
+}
+
+.reason-card:hover{
+
+  transform:translateY(-4px);
+}
+
+/* ===================== */
+/* Hidden State */
+/* ===================== */
+
+.heart-wrapper{
+
+  min-height:160px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+}
+
+.heart-pop{
+
+  font-size:4rem;
+
+  animation:heartbeat 1.5s infinite;
+}
+
+.tap-text{
+
+  margin-top:15px;
+
+  color:#f6d9e7;
+
+  letter-spacing:2px;
+
+  font-size:0.95rem;
+}
+
+/* ===================== */
+/* Revealed State */
+/* ===================== */
+
+.letter-content{
+
+  text-align:left;
+
+  animation:fadeIn 0.8s ease;
+}
+
+.reason-number{
+
+  font-size:0.9rem;
+
+  color:#ffbfd8;
+
+  margin-bottom:18px;
+
+  letter-spacing:4px;
+
+  font-weight:700;
+}
+
+/* ===================== */
+/* Layout */
+/* ===================== */
+
+.reason-layout{
+
+  display:flex;
+
+  align-items:flex-start;
+
+  justify-content:space-between;
+
+  gap:16px;
+}
+
+.reason-left{
+
+  flex:1;
+
+  min-width:0;
+}
+
+.reason-right{
+
+  width:90px;
+
+  flex-shrink:0;
+}
+
+/* ===================== */
+/* Text */
+/* ===================== */
+
+.reason-text{
+
+  line-height:2.1;
+
+  color:#f7e8ee;
+
+  font-size:1rem;
+
+  white-space:pre-wrap;
+
+  word-break:break-word;
+}
+
+/* ===================== */
+/* Image */
+/* ===================== */
+
+.reason-image{
+
+  width:90px;
+
+  height:90px;
+
+  object-fit:cover;
+
+  border-radius:18px;
+
+  border:2px solid rgba(255,255,255,0.15);
+
+  box-shadow:
+    0 0 20px rgba(255,191,216,0.25),
+    0 10px 30px rgba(0,0,0,0.25);
+
+  animation:imageReveal 0.9s ease;
+}
+
+/* ===================== */
+/* Cursor */
+/* ===================== */
+
+.cursor{
+
+  animation:blink 1s infinite;
+
+  color:#ffbfd8;
+
+  margin-left:2px;
+}
+
+@keyframes blink{
+
+  50%{
+    opacity:0;
+  }
+}
+
+/* ===================== */
+/* Heartbeat */
+/* ===================== */
+
+@keyframes heartbeat {
+
+  0%{
+    transform:scale(1);
+  }
+
+  25%{
+    transform:scale(1.15);
+  }
+
+  50%{
+    transform:scale(1);
+  }
+
+  75%{
+    transform:scale(1.2);
+  }
+
+  100%{
+    transform:scale(1);
+  }
+}
+
+/* ===================== */
+/* Fade In */
+/* ===================== */
+
+@keyframes fadeIn {
+
+  from{
+    opacity:0;
+    transform:translateY(15px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@keyframes imageReveal {
+
+  from{
+    opacity:0;
+    transform:scale(0.8);
+  }
+
+  to{
+    opacity:1;
+    transform:scale(1);
+  }
+}
+
+/* ===================== */
+/* Small Phones */
+/* ===================== */
+
+@media (max-width:480px){
+
+  .reason-layout{
+
+    gap:12px;
+  }
+
+  .reason-right{
+
+    width:75px;
+  }
+
+  .reason-image{
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:15px;
+  }
+
+  .reason-text{
+
+    font-size:0.95rem;
+
+    line-height:2;
+  }
+}

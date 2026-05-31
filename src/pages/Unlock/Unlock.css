@@ -1,0 +1,187 @@
+.unlock-screen{
+
+    min-height:100vh;
+  
+    display:flex;
+  
+    justify-content:center;
+  
+    align-items:center;
+  
+    padding:20px;
+  
+    position:relative;
+  
+    overflow:hidden;
+  
+    background:
+    radial-gradient(
+      circle at top,
+      rgba(255,191,216,0.18),
+      transparent 40%
+    ),
+    #08080f;
+  }
+  
+  /* Floating Stars */
+  
+  .stars{
+  
+    position:absolute;
+  
+    inset:0;
+  
+    background-image:
+    radial-gradient(white 1px, transparent 1px);
+  
+    background-size:50px 50px;
+  
+    opacity:0.15;
+  
+    animation:starsMove 30s linear infinite;
+  }
+  
+  .unlock-card{
+  
+    width:100%;
+  
+    max-width:430px;
+  
+    padding:45px 28px;
+  
+    border-radius:32px;
+  
+    background:rgba(255,255,255,0.06);
+  
+    backdrop-filter:blur(18px);
+  
+    border:1px solid rgba(255,255,255,0.08);
+  
+    text-align:center;
+  
+    z-index:2;
+  
+    animation:cardAppear 1s ease;
+  }
+  
+  .small-title{
+  
+    letter-spacing:4px;
+  
+    font-size:.75rem;
+  
+    color:#d9b5c4;
+  
+    margin-bottom:20px;
+  }
+  
+  .unlock-card h1{
+  
+    font-size:2.4rem;
+  
+    margin-bottom:25px;
+  
+    font-family:'Playfair Display', serif;
+  
+    line-height:1.3;
+  }
+  
+  .unlock-description{
+  
+    color:#ece1e6;
+  
+    line-height:2;
+  
+    margin-bottom:30px;
+  }
+  
+  .unlock-card input{
+  
+    width:100%;
+  
+    padding:16px;
+  
+    border:none;
+  
+    outline:none;
+  
+    border-radius:18px;
+  
+    margin-bottom:18px;
+  
+    background:rgba(255,255,255,0.08);
+  
+    color:white;
+  
+    font-size:1rem;
+  }
+  
+  .unlock-card input::placeholder{
+  
+    color:#cdb9c1;
+  }
+  
+  .unlock-card button{
+  
+    width:100%;
+  
+    padding:16px;
+  
+    border:none;
+  
+    border-radius:18px;
+  
+    cursor:pointer;
+  
+    font-size:1rem;
+  
+    font-weight:600;
+  
+    background:#ffd6e7;
+  
+    color:#111;
+  
+    transition:.3s;
+  }
+  
+  .unlock-card button:hover{
+  
+    transform:translateY(-2px);
+  }
+  
+  .error-message{
+  
+    margin-top:18px;
+  
+    color:#ffd4e4;
+  }
+  
+  /* Animations */
+  
+  @keyframes cardAppear{
+  
+    from{
+  
+      opacity:0;
+  
+      transform:translateY(25px);
+    }
+  
+    to{
+  
+      opacity:1;
+  
+      transform:translateY(0);
+    }
+  }
+  
+  @keyframes starsMove{
+  
+    from{
+      transform:translateY(0);
+    }
+  
+    to{
+      transform:translateY(-80px);
+    }
+  }
